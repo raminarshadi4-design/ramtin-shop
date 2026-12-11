@@ -1,0 +1,15 @@
+{
+  "name": "RAMTIN SHOP",
+  "short_name": "RAMTIN",
+  "start_url": "https://script.google.com/macros/s/AKfycby9dUW2YeBPz2RQoilBEyoZg2jkXWfbZPjR2oYhjOxpe-hZPx9SqSX9GNQZqP-poah9/exec",
+  "display": "standalone",
+  "background_color": "#100b19",
+  "theme_color": "#351442",
+  "icons": [
+    {
+      "src": "/ramtin-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
