@@ -7,7 +7,7 @@
   "theme_color": "#351442",
   "icons": [
     {
-      "src": "/ramtin-512.png",
+      "src": "ramtin-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
