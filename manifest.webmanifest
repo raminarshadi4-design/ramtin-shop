@@ -1,1 +1,21 @@
-
+{
+  "name": "RAMTIN | پیرایش رامتین",
+  "short_name": "RAMTIN",
+  "description": "تجربه متفاوت پیرایش رامتین",
+  "start_url": "/ramtin-shop/test.html?v=4",
+  "scope": "/ramtin-shop/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#100b19",
+  "theme_color": "#351442",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/ramtin-shop/ramtin-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
