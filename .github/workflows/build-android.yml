@@ -170,7 +170,25 @@ jobs:
 
       - name: Build APK
         run: gradle assembleDebug
+      - name: Verify RAMTIN APK
+        shell: bash
+        run: |
+          APK="app/build/outputs/apk/debug/app-debug.apk"
 
+          echo "===== APK FILE SIZE ====="
+          ls -lh "$APK"
+
+          echo "===== APK FILE TYPE ====="
+          file "$APK"
+
+          echo "===== APK SIGNATURE ====="
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK"
+
+          echo "===== APK PACKAGE INFO ====="
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$APK"
+
+          echo "===== APK CONTENTS ====="
+          unzip -l "$APK"
       - name: Upload RAMTIN APK
         uses: actions/upload-artifact@v4
         with:
